@@ -1,6 +1,6 @@
 ## Welcome
 
-[Fabula](https://fabularesearch.org/) is a tiny research lab founded by [James Ryan](https://jamesryan.computer). We are applying narrative theory to AI safety, with a particular focus on [representation engineering](https://arxiv.org/abs/2310.01405). More broadly, we are building tools to support [research automation](https://www.lesswrong.com/posts/WJ7y8S9WdKRvrzJmR/building-ai-research-fleets) in this area.
+[Fabula](https://fabularesearch.org/) is a tiny research collective founded by [James Ryan](https://jamesryan.computer). We are applying narrative theory to AI safety, with a particular focus on [representation engineering](https://arxiv.org/abs/2310.01405). More broadly, we are building tools to support [research automation](https://www.lesswrong.com/posts/WJ7y8S9WdKRvrzJmR/building-ai-research-fleets) in this area.
 
 You've found our home on GitHub, which houses publicly available research tools and repositories associated with our research outputs.
 
